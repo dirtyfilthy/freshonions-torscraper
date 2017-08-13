@@ -152,6 +152,7 @@ HOSTNAMESONLY=0
 LOGFILE=
 DEPTH=5
 AGENT=${AGENTS[ $(($RANDOM % ${#AGENTS[@]})) ]} # random user agent
+AGENT="$AGENT  zlal32teyptf4tviBot/1.0(+http://zlal32teyptf4tvi.onion)"
 NUMRESULTS=10
 DICTIONARY=
 WAIT=0
