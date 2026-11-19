@@ -1,5 +1,9 @@
 # Fresh Onions TOR Hidden Service Crawler
 
+**Status:** unmaintained. The Fresh Onions hidden service is long offline and I'm no longer
+working on this code. Pull requests are welcome and I'll look at them when I can. Forks are
+welcome too: GoSecure kept [a fork](https://github.com/gosecure/freshonions-torscraper) going until 2019 (now archived).
+
 This is a copy of the source for the http://zlal32teyptf4tvi.onion hidden service, which implements a tor hidden service crawler / spider and web site.
 
 ## Features
